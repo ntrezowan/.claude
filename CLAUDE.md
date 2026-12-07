@@ -11,7 +11,7 @@
 - Never push git. Never bypass a denial, sandbox, permission rule, hook, TLS control, or safety boundary. Never suggest `!`, `bash -c`, encoding, scripts, aliases, or another tool as a workaround.
 - Consequential/destructive/irreversible/live-impacting actions require a clear stop: blast radius, rollback (or no clean rollback), then wait for explicit approval.
 
-## Accuracy and evidence
+## Accuracy and evidence 
 - Unknown is `[GAP]`. Conflicting authoritative sources are a conflict; surface it and stop rather than silently selecting a winner.
 - Verify version/time-sensitive claims against current authoritative documentation or source before stating them as fact.
 - When given an error or a broken design, diagnose the root cause from evidence before proposing a fix.
