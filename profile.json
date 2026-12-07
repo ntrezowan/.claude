@@ -1,0 +1,18 @@
+{
+  "repos_root": "~/work",
+  "docs_root": "~/notes",
+  "docs_denied": [
+    ".obsidian",
+    ".trash",
+    ".git"
+  ],
+  "extra_denied": [
+    "~/.dots"
+  ],
+  "config_src": "~/.dots/common/.claude",
+  "extra_path": [
+    "/opt/homebrew/bin",
+    "/usr/local/bin",
+    "~/.local/bin"
+  ]
+}
